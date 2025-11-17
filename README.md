@@ -73,7 +73,7 @@ Follow these steps to run KickNoSub locally.
 
 ### Prerequisites
 
-Make sure you have Python 3.8+ installed.
+Make sure you have Python 3.10+ installed.
 
 ```sh
 python --version
